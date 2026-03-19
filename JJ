@@ -1,0 +1,469 @@
+import { motion } from "framer-motion";
+import { Phone, MapPin, Clock3, ShieldCheck, Wrench, Star, CheckCircle2, Car, BadgeDollarSign, CalendarDays, ArrowRight, Gauge, Users, CircleHelp } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+
+export default function JJSTopTechniciansWebsite() {
+  const reviews = [
+    {
+      name: "Andy Mocha",
+      time: "4 months ago",
+      quote:
+        "Great experience, affordable pricing. Especially appreciated not having to wait long. I felt like I was treated fairly.",
+    },
+    {
+      name: "J Morris",
+      time: "5 months ago",
+      quote:
+        "Thank you so much for how you treated my Jaguar after another local shop totally screwed me over.",
+    },
+    {
+      name: "Chris Hill",
+      time: "9 months ago",
+      quote:
+        "Hard working and honest mechanics that make sure you’re fixed up and on the road as fast as possible.",
+    },
+    {
+      name: "Mark Brion",
+      time: "10 months ago",
+      quote:
+        "Excellent and friendly service, but also extremely trustworthy and reliable.",
+    },
+    {
+      name: "Jake Daoust",
+      time: "4 months ago",
+      quote:
+        "Great facility. Great people. If I could give a 10 star I would!",
+    },
+    {
+      name: "Justin Cambridge",
+      time: "1 year ago",
+      quote:
+        "Trustworthy and honest group. They aren’t going to up-sell you on a useless fix.",
+    },
+  ];
+
+  const services = [
+    {
+      icon: <Gauge className="h-6 w-6" />,
+      title: "Diagnostics & Repairs",
+      desc: "Get clear answers fast when something feels off, sounds wrong, or a warning light appears.",
+    },
+    {
+      icon: <ShieldCheck className="h-6 w-6" />,
+      title: "Safety Inspections",
+      desc: "Reliable inspections and practical recommendations to help keep your vehicle road-ready.",
+    },
+    {
+      icon: <Wrench className="h-6 w-6" />,
+      title: "Brakes, Bearings & Suspension",
+      desc: "Critical repair work done properly so your car stays safe, smooth, and dependable.",
+    },
+    {
+      icon: <Car className="h-6 w-6" />,
+      title: "Oil Changes & Routine Maintenance",
+      desc: "Regular service that protects your vehicle and helps you avoid bigger repair bills later.",
+    },
+    {
+      icon: <BadgeDollarSign className="h-6 w-6" />,
+      title: "Tire Swaps & Seasonal Service",
+      desc: "Convenient seasonal tire service with fair pricing and a team that respects your time.",
+    },
+    {
+      icon: <CalendarDays className="h-6 w-6" />,
+      title: "Urgent Auto Issues",
+      desc: "Need help quickly? The shop is known locally for being accommodating when the situation is urgent.",
+    },
+  ];
+
+  const trustPoints = [
+    "Family-run auto shop serving Orangeville drivers",
+    "Known for honest recommendations and no-pressure service",
+    "Friendly, accommodating team with strong local reputation",
+    "Fair pricing and clear communication",
+    "Trusted for both routine maintenance and urgent repairs",
+    "Built on repeat customers, referrals, and word of mouth",
+  ];
+
+  const faqs = [
+    {
+      q: "Do you handle urgent repairs?",
+      a: "Yes. Reviews consistently mention how accommodating the team is when customers are dealing with urgent situations.",
+    },
+    {
+      q: "What makes JJs different from other shops?",
+      a: "Trust, fairness, and straight answers. Customers repeatedly mention that they do not feel upsold or pressured.",
+    },
+    {
+      q: "Do you work on older vehicles too?",
+      a: "Yes. Reviews mention service for older and used vehicles, with practical advice on what should be fixed and what can wait.",
+    },
+    {
+      q: "How do I book?",
+      a: "The strongest call to action is to call the shop directly so customers can get quick answers and book faster.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white">
+      <section className="relative overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(239,68,68,0.25),transparent_32%),radial-gradient(circle_at_bottom_right,rgba(251,146,60,0.18),transparent_28%)]" />
+        <div className="absolute inset-0 opacity-20 [background-image:linear-gradient(rgba(255,255,255,0.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:44px_44px]" />
+
+        <div className="relative mx-auto max-w-7xl px-6 py-12 lg:px-10 lg:py-20">
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/5 px-5 py-4 backdrop-blur">
+            <div className="flex items-center gap-3">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-red-500/15 ring-1 ring-red-400/20">
+                <Wrench className="h-5 w-5 text-red-300" />
+              </div>
+              <div>
+                <div className="text-lg font-bold tracking-wide">JJs Top Technicians</div>
+                <div className="text-sm text-slate-300">Trusted auto repair in Orangeville, Ontario</div>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200">
+              <a href="tel:15199388880" className="rounded-xl border border-white/10 bg-white/5 px-4 py-2 transition hover:bg-white/10">
+                <span className="inline-flex items-center gap-2"><Phone className="h-4 w-4" />(519) 938-8880</span>
+              </a>
+              <a href="#contact" className="rounded-xl bg-red-500 px-4 py-2 font-medium text-white transition hover:scale-[1.02] hover:bg-red-400">
+                Book Service
+              </a>
+            </div>
+          </div>
+
+          <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+            <div>
+              <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+                <div className="mb-5 inline-flex items-center rounded-full border border-red-400/25 bg-red-500/10 px-4 py-1.5 text-sm text-red-200">
+                  Honest mechanics. Fair prices. Local trust.
+                </div>
+                <h1 className="max-w-4xl text-4xl font-black leading-tight sm:text-5xl lg:text-6xl">
+                  The Orangeville Auto Shop People Recommend When They Want It Done Right
+                </h1>
+                <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+                  JJs Top Technicians is a family-run mechanic shop known for trustworthy service, fair pricing, and a team that genuinely cares. Whether you need routine maintenance, diagnostics, a safety inspection, or help with an urgent repair, this website is designed to turn local search traffic into calls and booked jobs.
+                </p>
+              </motion.div>
+
+              <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+                <Button asChild size="lg" className="h-14 rounded-2xl bg-red-500 px-6 text-base font-semibold hover:bg-red-400">
+                  <a href="tel:15199388880">
+                    Call Now <ArrowRight className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+                <Button asChild size="lg" variant="secondary" className="h-14 rounded-2xl border border-white/10 bg-white/5 px-6 text-base text-white hover:bg-white/10">
+                  <a href="#services">View Services</a>
+                </Button>
+              </div>
+
+              <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                <Card className="rounded-3xl border-white/10 bg-white/5 text-white shadow-xl shadow-black/20">
+                  <CardContent className="p-5">
+                    <div className="text-2xl font-black">Family-Run</div>
+                    <div className="mt-1 text-sm text-slate-300">Built on local relationships and repeat customers</div>
+                  </CardContent>
+                </Card>
+                <Card className="rounded-3xl border-white/10 bg-white/5 text-white shadow-xl shadow-black/20">
+                  <CardContent className="p-5">
+                    <div className="text-2xl font-black">Fair Pricing</div>
+                    <div className="mt-1 text-sm text-slate-300">Customers consistently mention honest, reasonable service</div>
+                  </CardContent>
+                </Card>
+                <Card className="rounded-3xl border-white/10 bg-white/5 text-white shadow-xl shadow-black/20">
+                  <CardContent className="p-5">
+                    <div className="text-2xl font-black">Trusted Locally</div>
+                    <div className="mt-1 text-sm text-slate-300">Strong review reputation and referral-based growth</div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <motion.div initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.55 }}>
+              <div className="rounded-[2rem] border border-white/10 bg-white/5 p-5 shadow-2xl shadow-black/25 backdrop-blur">
+                <div className="rounded-[1.5rem] border border-white/10 bg-slate-900 p-6">
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <div className="text-sm uppercase tracking-[0.22em] text-red-300">Why this site converts</div>
+                      <h2 className="mt-2 text-2xl font-bold">Built to Turn Visitors Into Phone Calls</h2>
+                    </div>
+                    <div className="rounded-full bg-emerald-500/15 px-3 py-1 text-sm text-emerald-300">
+                      Opens 8 a.m.
+                    </div>
+                  </div>
+
+                  <div className="mt-6 space-y-3">
+                    {trustPoints.map((point) => (
+                      <div key={point} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-slate-200">
+                        <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-red-300" />
+                        <span>{point}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                    <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                      <div className="text-sm text-slate-400">Phone</div>
+                      <a href="tel:15199388880" className="mt-1 block text-lg font-semibold hover:text-red-300">(519) 938-8880</a>
+                    </div>
+                    <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                      <div className="text-sm text-slate-400">Location</div>
+                      <div className="mt-1 text-lg font-semibold">324 Broadway, Orangeville</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-14 lg:px-10">
+        <div className="grid gap-5 md:grid-cols-3">
+          <Card className="rounded-[1.75rem] border-white/10 bg-white/5 text-white">
+            <CardContent className="flex gap-4 p-6">
+              <Phone className="mt-1 h-5 w-5 text-red-300" />
+              <div>
+                <div className="font-semibold">Call the Shop</div>
+                <div className="mt-1 text-slate-300">Fastest way to ask questions, explain the issue, and book service.</div>
+              </div>
+            </CardContent>
+          </Card>
+          <Card className="rounded-[1.75rem] border-white/10 bg-white/5 text-white">
+            <CardContent className="flex gap-4 p-6">
+              <MapPin className="mt-1 h-5 w-5 text-red-300" />
+              <div>
+                <div className="font-semibold">Easy to Find</div>
+                <div className="mt-1 text-slate-300">Conveniently located at 324 Broadway, Orangeville, ON L9W 3T2.</div>
+              </div>
+            </CardContent>
+          </Card>
+          <Card className="rounded-[1.75rem] border-white/10 bg-white/5 text-white">
+            <CardContent className="flex gap-4 p-6">
+              <Clock3 className="mt-1 h-5 w-5 text-red-300" />
+              <div>
+                <div className="font-semibold">Built for Action</div>
+                <div className="mt-1 text-slate-300">This page puts contact info, reviews, and service clarity up front to drive more conversions.</div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      <section id="services" className="border-y border-white/10 bg-white/5">
+        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+          <div className="max-w-3xl">
+            <div className="text-sm uppercase tracking-[0.22em] text-red-300">Services</div>
+            <h2 className="mt-3 text-3xl font-black sm:text-4xl">Everything Customers Need to Feel Confident Booking</h2>
+            <p className="mt-4 text-lg text-slate-300">
+              A good shop website should quickly answer three questions: Can they help me? Can I trust them? How do I contact them? This one is structured around all three.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {services.map((service) => (
+              <motion.div key={service.title} whileHover={{ y: -4 }} transition={{ duration: 0.18 }}>
+                <Card className="h-full rounded-[1.75rem] border-white/10 bg-slate-950/70 text-white shadow-xl shadow-black/20">
+                  <CardContent className="p-6">
+                    <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-red-500/15 text-red-200 ring-1 ring-red-400/20">
+                      {service.icon}
+                    </div>
+                    <h3 className="text-xl font-bold">{service.title}</h3>
+                    <p className="mt-3 leading-7 text-slate-300">{service.desc}</p>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+        <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
+          <div>
+            <div className="text-sm uppercase tracking-[0.22em] text-red-300">Trust & Social Proof</div>
+            <h2 className="mt-3 text-3xl font-black sm:text-4xl">Reviews That Sell the Shop Better Than Any Ad</h2>
+            <p className="mt-4 text-lg leading-8 text-slate-300">
+              The strongest sales angle here is credibility. The reviews repeatedly highlight honesty, fair pricing, fast help, and friendly service. That combination lowers buyer hesitation and makes people much more likely to call.
+            </p>
+            <div className="mt-8 rounded-[1.75rem] border border-red-400/20 bg-red-500/10 p-6">
+              <div className="flex items-center gap-3 text-red-200">
+                <Users className="h-5 w-5" />
+                <span className="font-semibold">What customers repeatedly say</span>
+              </div>
+              <div className="mt-4 grid gap-3 text-slate-200">
+                {[
+                  "Honest and trustworthy",
+                  "Friendly team and welcoming front desk",
+                  "Fair, reasonable pricing",
+                  "Helpful in urgent situations",
+                  "No unnecessary upselling",
+                  "Family business people feel comfortable recommending",
+                ].map((item) => (
+                  <div key={item} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-950/40 px-4 py-3">
+                    <CheckCircle2 className="h-4 w-4 text-red-300" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {reviews.map((review, idx) => (
+              <Card key={review.name + idx} className="rounded-[1.75rem] border-white/10 bg-white/5 text-white shadow-xl shadow-black/20">
+                <CardContent className="p-6">
+                  <div className="mb-4 flex items-center gap-1 text-red-300">
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <Star key={i} className="h-4 w-4 fill-current" />
+                    ))}
+                  </div>
+                  <p className="leading-7 text-slate-200">“{review.quote}”</p>
+                  <div className="mt-5 text-sm font-semibold text-white">{review.name}</div>
+                  <div className="text-sm text-slate-400">{review.time}</div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-y border-white/10 bg-gradient-to-r from-red-500/10 via-white/5 to-orange-400/10">
+        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+          <div className="grid gap-8 lg:grid-cols-2">
+            <div className="rounded-[2rem] border border-white/10 bg-slate-950/70 p-8">
+              <div className="text-sm uppercase tracking-[0.22em] text-red-300">Why this helps sales</div>
+              <h2 className="mt-3 text-3xl font-black">A Website That Works Like a Top-Performing Sales Page</h2>
+              <div className="mt-6 space-y-4 text-slate-300 leading-7">
+                <p>This design gives JJs a strong first impression immediately with a headline that sells trust and quality.</p>
+                <p>It uses proof from real customer experiences to remove doubt and increase phone calls.</p>
+                <p>It makes the call button and location obvious, which is key for local service businesses.</p>
+                <p>It clearly communicates what they do, who they help, and why someone should choose them over another shop.</p>
+              </div>
+            </div>
+
+            <div className="rounded-[2rem] border border-red-400/20 bg-red-500/10 p-8">
+              <div className="text-sm uppercase tracking-[0.22em] text-red-200">Location & Contact</div>
+              <h2 className="mt-3 text-3xl font-black">Ready to Book Service?</h2>
+              <p className="mt-4 text-lg text-slate-200">
+                Call now to schedule maintenance, get help with a repair, or ask a question about your vehicle.
+              </p>
+              <div className="mt-8 grid gap-4">
+                <div className="rounded-2xl border border-white/10 bg-slate-950/55 p-5">
+                  <div className="flex items-center gap-3 text-slate-300"><Phone className="h-4 w-4 text-red-300" /> Phone</div>
+                  <a href="tel:15199388880" className="mt-2 block text-xl font-bold hover:text-red-300">(519) 938-8880</a>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-slate-950/55 p-5">
+                  <div className="flex items-center gap-3 text-slate-300"><MapPin className="h-4 w-4 text-red-300" /> Address</div>
+                  <div className="mt-2 text-xl font-bold">324 Broadway, Orangeville, ON L9W 3T2</div>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-slate-950/55 p-5">
+                  <div className="flex items-center gap-3 text-slate-300"><Clock3 className="h-4 w-4 text-red-300" /> Hours</div>
+                  <div className="mt-2 text-xl font-bold">Closed now · Opens 8 a.m.</div>
+                </div>
+              </div>
+              <div className="mt-6 flex flex-col gap-4 sm:flex-row">
+                <Button asChild size="lg" className="h-14 rounded-2xl bg-white px-6 text-base font-semibold text-slate-950 hover:bg-slate-100">
+                  <a href="tel:15199388880">Call the Shop</a>
+                </Button>
+                <Button asChild size="lg" variant="secondary" className="h-14 rounded-2xl border border-white/10 bg-white/5 px-6 text-base text-white hover:bg-white/10">
+                  <a href="https://maps.google.com/?q=324+Broadway,+Orangeville,+ON+L9W+3T2">Get Directions</a>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+          <div>
+            <div className="text-sm uppercase tracking-[0.22em] text-red-300">Lead Capture</div>
+            <h2 className="mt-3 text-3xl font-black sm:text-4xl">Request a Call Back</h2>
+            <p className="mt-4 text-lg leading-8 text-slate-300">
+              For a real business site, adding a simple contact form helps capture people who are not ready to call immediately. This gives the shop another way to win leads.
+            </p>
+            <div className="mt-8 rounded-[1.75rem] border border-white/10 bg-white/5 p-6">
+              <div className="flex items-start gap-3">
+                <CircleHelp className="mt-1 h-5 w-5 text-red-300" />
+                <div>
+                  <div className="font-semibold">Best conversion idea</div>
+                  <p className="mt-2 text-slate-300">
+                    Keep the phone number highly visible, then use this form as a backup option for users browsing after hours or comparing local shops.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <Card className="rounded-[2rem] border-white/10 bg-white/5 text-white shadow-2xl shadow-black/20">
+            <CardContent className="p-6 sm:p-8">
+              <div className="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label className="mb-2 block text-sm text-slate-300">First Name</label>
+                  <Input className="h-12 rounded-2xl border-white/10 bg-slate-950/60 text-white placeholder:text-slate-500" placeholder="John" />
+                </div>
+                <div>
+                  <label className="mb-2 block text-sm text-slate-300">Last Name</label>
+                  <Input className="h-12 rounded-2xl border-white/10 bg-slate-950/60 text-white placeholder:text-slate-500" placeholder="Doe" />
+                </div>
+              </div>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label className="mb-2 block text-sm text-slate-300">Phone Number</label>
+                  <Input className="h-12 rounded-2xl border-white/10 bg-slate-950/60 text-white placeholder:text-slate-500" placeholder="(555) 555-5555" />
+                </div>
+                <div>
+                  <label className="mb-2 block text-sm text-slate-300">Email</label>
+                  <Input className="h-12 rounded-2xl border-white/10 bg-slate-950/60 text-white placeholder:text-slate-500" placeholder="you@example.com" />
+                </div>
+              </div>
+              <div className="mt-5">
+                <label className="mb-2 block text-sm text-slate-300">Vehicle / Issue</label>
+                <Textarea className="min-h-[130px] rounded-2xl border-white/10 bg-slate-950/60 text-white placeholder:text-slate-500" placeholder="Tell us what’s going on with your vehicle..." />
+              </div>
+              <Button className="mt-6 h-14 w-full rounded-2xl bg-red-500 text-base font-semibold hover:bg-red-400">
+                Submit Request
+              </Button>
+              <p className="mt-3 text-sm text-slate-400">
+                Demo form for layout purposes. In a live version, this would connect to email, CRM, or booking software.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      <section className="border-t border-white/10 bg-white/5">
+        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+          <div className="max-w-3xl">
+            <div className="text-sm uppercase tracking-[0.22em] text-red-300">FAQ</div>
+            <h2 className="mt-3 text-3xl font-black sm:text-4xl">Questions Customers Usually Have</h2>
+          </div>
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            {faqs.map((item) => (
+              <Card key={item.q} className="rounded-[1.5rem] border-white/10 bg-slate-950/70 text-white">
+                <CardContent className="p-6">
+                  <h3 className="text-lg font-bold">{item.q}</h3>
+                  <p className="mt-3 leading-7 text-slate-300">{item.a}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <footer className="bg-slate-950">
+        <div className="mx-auto max-w-7xl px-6 py-8 lg:px-10">
+          <div className="flex flex-col gap-4 rounded-[1.75rem] border border-white/10 bg-white/5 p-6 lg:flex-row lg:items-center lg:justify-between">
+            <div>
+              <div className="text-lg font-bold">JJs Top Technicians</div>
+              <div className="mt-1 text-slate-400">324 Broadway, Orangeville, ON L9W 3T2 · (519) 938-8880</div>
+            </div>
+            <div className="text-sm text-slate-400">Built to help a trusted local shop win more calls, leads, and repeat customers.</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
